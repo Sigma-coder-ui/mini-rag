@@ -1,7 +1,7 @@
 # Mini RAG
 Paste text, ask a question, get an answer with citations.
 
-Live URL: <add> | Resume: <add>
+Live URL:  https://mini-rag-eosin.vercel.app | Resume: https://drive.google.com/file/d/1vEIE_wYELlckCf3ZEkdiPVk-IKmVITBp/view?usp=sharing
 
 ## Architecture
 ```mermaid
